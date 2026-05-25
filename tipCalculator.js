@@ -70,7 +70,7 @@ async function main() {
     const { tipAmount, totalBill, perPerson } = calculateTip(bill, tip, people);
 
     // -- OUTPUT --
-    console.log("/n" + "=".repeat(30));
+    console.log("\n" + "=".repeat(30));
     console.log("RESULTS");
     console.log("=".repeat(30));
     console.log(`Bill Amount: $${bill.toFixed(2)}`);
@@ -83,3 +83,4 @@ async function main() {
 
     rl.close();
 }
+main();
